@@ -121,3 +121,37 @@ Room: 'D' | Nights: 3 | Peak Season: Yes | Weekend: Yes | Breakfast: Yes
 Nightly Rate : Rs 5850.00
 3-Night Total: Rs 17550.00
 ```
+
+### 8. Warehouse Four-Corner Overlap Rectangle Checker
+Checks whether two axis-aligned rectangular floor zones overlap and calculates the overlap area.
+
+**Rules:**
+- Overlap width = min(x2, x4) - max(x1, x3)
+- Overlap height = min(y2, y4) - max(y1, y3)
+- Zones overlap only when width > 0 AND height > 0
+- Overlap area = width x height (0 if there is no overlap)
+
+**Sample Input**
+```
+Zone 1: (0,0) to (5,5) | Zone 2: (3,3) to (8,8)
+```
+**Sample Output**
+```
+Zones Overlap: Yes | Overlap Area: 4 sq.m
+```
+
+### 9. Smart Thermostat Seasonal Energy Mode Selector
+Selects the air-conditioning mode from the season and the current room temperature.
+
+**Rules:**
+- Summer ('S'): above 28 C = High Cool, 23 to 28 C = Eco Cool, below 23 C = Fan Only
+- Winter ('W'): below 16 C = High Heat, 16 to 22 C = Eco Heat, above 22 C = Fan Only
+
+**Sample Input**
+```
+Season: 'S' (Summer) | Room Temp: 26 C
+```
+**Sample Output**
+```
+Season: Summer | Temp: 26 C -> Mode: Eco Cool
+```
