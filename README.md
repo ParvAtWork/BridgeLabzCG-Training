@@ -1,7 +1,6 @@
 # Capgemini Training - Practice Questions
 
-Python solutions for the practice questions given in CG GLA Training 2027
-(Java Full Stack Program with GenAI).
+Solutions for the practice questions given in CG GLA Training 2027 (Java Full Stack Program with GenAI). Day 1 is solved in Python, Day 2 onwards in Java.
 
 ## Day 1 Questions
 
@@ -64,6 +63,12 @@ python Day1_Questions\q4_clock_angle.py
 ## Day 2 Questions
 
 All Day 2 solutions are inside the `Day2_Questions` folder.
+
+File: `Q5LoanApprovalScreener.java`
+File: `Q6QuadraticRoots.java`
+File: `Q7HotelTariff.java`
+File: `Q8RectangleOverlap.java`
+File: `Q9ThermostatMode.java`
 
 ### 5. Three-Factor Loan Approval Risk Tier Screener
 Classifies a loan application into Prime, Standard, Manual Review or Rejected using credit score, annual income and debt-to-income ratio.
