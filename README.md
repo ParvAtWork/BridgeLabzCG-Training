@@ -191,3 +191,129 @@ Code 5 -> View: Yes | Edit: No | Delete: Yes
 ```
 
 File: `Q10AccessRightsChecker.java`
+
+### 11. University Ending Score & Honors Standing Converter
+
+**Scenario**
+At Meridian Institute, ending standing combines 3 numeric subject marks (out of 100) into a percentage, converts the percentage to a 10-point score (percentage / 10.0), and checks honors: >= 8.5 earns 'First Division with Distinction' (only if every single subject mark is >= 50), >= 6.0 earns 'First Division', >= 4.0 earns 'Pass', and below 4.0 (or any subject < 40) earns 'Fail'.
+
+Evaluate subject marks 92, 88 and 90 and display percentage, 10-point score and ending standing.
+
+**Rules:**
+1. Subject Floor: Any subject strictly below 40 forces 'Fail' regardless of average.
+2. Honors Floor: Distinction requires 10-point score >= 8.5 AND every subject >= 50.
+
+**Problem Requirement**
+Convert 3 subject marks to percentage, 10-point score and academic standing, obeying subject floors.
+
+**Sample Input**
+```
+Marks: 92, 88, 90
+```
+**Sample Output**
+```
+Percentage: 90.00% | Score: 9.00/10 | Standing: First Division with Distinction
+```
+
+File: `Q11UniversityHonorsConverter.java`
+
+### 12. Water Supply Meter Tiered Commercial Bill
+
+**Scenario**
+CityWater bills shops in kiloliters: 0-20 kL @ Rs 15, 21-50 kL @ Rs 28, above 50 kL @ Rs 42. Shops using under 15 kL earn a Rs 100 conservation rebate; shops exceeding 60 kL pay a 12% water-stress levy on the usage charge.
+
+Calculate the bill for a restaurant consuming 65 kL for the current month.
+
+**Rules:**
+1. Progressive Slabs: First 20 @ Rs 15, next 30 @ Rs 28, remainder @ Rs 42.
+2. Rebate / Levy: Under 15 kL deducts Rs 100; above 60 kL adds 12% levy on usage charge.
+
+**Problem Requirement**
+Compute a commercial water bill across three progressive slabs plus rebate or high-usage levy.
+
+**Sample Input**
+```
+Usage: 65 kL
+```
+**Sample Output**
+```
+Usage Charge: Rs 1770.00 | Levy (12%): Rs 212.40 | Total: Rs 1982.40
+```
+
+File: `Q12WaterBillCalculator.java`
+
+### 13. Exact Change Coin & Note Minimum Breakdown
+
+**Scenario**
+At Central Metro Vending, customers insert large notes and expect exact change in the fewest Indian notes/coins from Rs 500, 200, 100, 50, 20, 10, 5, 2 and 1.
+
+Compute change owed when a passenger pays Rs 2000 for a Rs 637 ticket and display the count of each note and coin handed back.
+
+**Rules:**
+1. Change Owed: Paid amount minus ticket fare.
+2. Greedy Division: Divide and take remainder sequentially from Rs 500 down to Re 1.
+
+**Problem Requirement**
+Calculate exact change from Rs 2000 minus Rs 637 broken into standard Rupee denominations.
+
+**Sample Input**
+```
+Paid: Rs 2000 | Ticket Fare: Rs 637
+```
+**Sample Output**
+```
+Change Owed: Rs 1363
+500x2 | 200x1 | 100x1 | 50x1 | 10x1 | 2x1 | 1x1
+```
+
+File: `Q13ExactChangeBreakdown.java`
+
+### 14. Train Arrival 24-Hour Time Addition With Day Wrap
+
+**Scenario**
+Station announcer Meera adds a train's travel duration (in minutes) onto its departure time (24-hour HH and MM) to announce the exact arrival clock time and note how many days later it arrives.
+
+Starting at 22:45 with a 195-minute journey, compute the exact arrival day offset and HH:MM.
+
+**Rules:**
+1. Convert to Total Minutes: (hour * 60 + minute) + duration.
+2. Wrap Days: Days ahead = total / 1440; remaining minutes split back into HH and MM.
+
+**Problem Requirement**
+Add travel minutes onto a 24-hour departure time and compute arrival time and day rollover.
+
+**Sample Input**
+```
+Departure: 22:45 | Travel Duration: 195 minutes
+```
+**Sample Output**
+```
+Arrival Time: 02:00 (+1 day)
+```
+
+File: `Q14TrainArrivalCalculator.java`
+
+### 15. Parcel Delivery Priority Lane Score Assigner
+
+**Scenario**
+Before morning dispatch, supervisor Rakesh computes a simple numeric priority rating: fragile adds +40 points, perishable adds +50 points, express adds +30 points, and distance over 200 km adds +20 points. Ratings >= 80 label 'Tier-1 Urgent', 40-79 label 'Tier-2 Fast', and < 40 label 'Tier-3 Standard'.
+
+Evaluate a fragile, express, 250 km parcel (non-perishable) and print its score and label.
+
+**Rules:**
+1. Additive Points: Fragile (+40), Perishable (+50), Express (+30), Distance > 200 km (+20).
+2. Tiers: >= 80 Urgent, >= 40 Fast, < 40 Standard.
+
+**Problem Requirement**
+Sum conditional priority points for a shipment and assign its urgency tier.
+
+**Sample Input**
+```
+Fragile: Yes | Perishable: No | Express: Yes | Distance: 250 km
+```
+**Sample Output**
+```
+Priority Score: 90 | Tier: Tier-1 Urgent
+```
+
+File: `Q15ParcelPriorityAssigner.java`
